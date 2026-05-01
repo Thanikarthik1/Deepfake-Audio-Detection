@@ -29,3 +29,10 @@ Precision: 99.48%
 Recall: 99.35%
 
 F1-Score: 99.41%
+
+### **Model Setup**
+This repository contains the inference code, but the trained `deepfake_resnet18_weights.pth` file (45MB) is hosted externally due to size limitations.
+
+1. **Download the model weights:** [https://huggingface.co/spaces/karthik-the-great/deepfake-audio-detector]
+2. **Placement:** After downloading, place the file in the **root directory** of this project folder.
+3. **Execution:** Once the file is in place, you can run `python app.py` to start the local interface.
